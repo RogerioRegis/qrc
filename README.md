@@ -1,0 +1,2 @@
+# qrc
+Códigos QR compactos
